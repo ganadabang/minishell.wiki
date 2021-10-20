@@ -44,7 +44,7 @@
 
 - name 
 
-    A word consisting solely of letters, numbers, and underscores, and beginning with a letter or underscore. Names are used as shell variable and function names. Also referred to as an identifier. 
+    A word consisting solely of letters, numbers, and underscores, and beginning with a letter or underscore. Names are used as shell variables and function names. Also referred to as an identifier. 
 
 - operator
 
@@ -68,11 +68,11 @@
 
 - special builtin 
 
-    A shell builtin command that has been classified as special by the posix standard.
+    A shell builtin command that has been classified as special by the POSIX standard.
 
 - token
 
-    A sequence of characters considered a single unit by the shell. It is either <u>a word or an operator.</u> 
+    A sequence of characters is considered a single unit by the shell. It is either <u>a word or an operator.</u> 
 
 - word
 
@@ -112,7 +112,7 @@ Words may not include unquoted metacharacters.
 
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /><br>Created by [ganadabang](https://github.com/ganadabang)</br>
 
-This images are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
+These images are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
 
 ## 구조도-프로토 타입
 ![](https://images.velog.io/images/ganadabang/post/cd8b4798-78c7-4ae0-ab68-03509d2c15fc/mush00.png)
