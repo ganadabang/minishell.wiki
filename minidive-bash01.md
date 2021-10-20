@@ -119,7 +119,7 @@ _이미지 퍼가신다면 출처 남겨주세요._
 ## 파싱 아이디어
 
 #### 파싱 흐름
-1. blank단위로 token을 차례대로 분리
+1. blank(space, tab)단위로 token을 차례대로 분리
 2. foreach if isoper(token) == true then oper else word
 3. operator -> control? redirection?
 4. word -> cmd? args?
@@ -129,5 +129,5 @@ _이미지 퍼가신다면 출처 남겨주세요._
 1. 대부분의 경우 operator의 전후로 word가 있어야 함 없는 경우 신택스 에러(예외: `;' ... 등?)
 
 
-### *Reference*
+## Reference
 [GNU Bash manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/)
