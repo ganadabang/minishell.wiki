@@ -109,7 +109,10 @@ Words may not include unquoted metacharacters.
 
 ![](https://images.velog.io/images/ganadabang/post/59b09e9a-a6bb-4b9b-96c1-62dd35ae3adc/Blank%20diagram%20-%20Page%201%20(1).png)
 
-_이미지 퍼가신다면 출처 남겨주세요._
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /><br>Created by [ganadabang](https://github.com/ganadabang)</br>
+
+This images are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
 
 ## 구조도-프로토 타입
 ![](https://images.velog.io/images/ganadabang/post/cd8b4798-78c7-4ae0-ab68-03509d2c15fc/mush00.png)
