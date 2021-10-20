@@ -1,4 +1,4 @@
-<i>minishell 기능 구현에 앞서 bash manual 중요한 부분 밑줄 그어가며 읽기1</i>
+<i>minishell 기능 구현에 앞서 [Bash Reference Manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/) 중요한 부분 밑줄 그어가며 읽기1</i>
 
 ## 2. Definition
 
