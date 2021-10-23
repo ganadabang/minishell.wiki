@@ -254,7 +254,7 @@ The special pattern characters have the following meanings:
 
 After the preceding expansions, all unquoted occurrences of the characters ‘\’, ‘ ’ ’, and ‘ " ’ that did not result from one of the above expansions are removed.
 
-# 밑줄 모음
+## 밑줄 모음
 
 - **Quoting**
 
