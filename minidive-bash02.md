@@ -340,7 +340,7 @@ After the preceding expansions, all unquoted occurrences of the characters ‘\�
     1  2
     ```
 
- ## 정리
+## 정리
 ![](https://images.velog.io/images/ganadabang/post/b5c80d6d-49a1-4f3e-a651-d1283da74039/dd.png)
 
 
