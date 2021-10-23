@@ -78,7 +78,7 @@
 
     A sequence of characters treated as a unit by the shell. <u>Words may not include unquoted metacharacters.</u>
 
-## 밑줄 모음(모두 중요하지만)
+## 밑줄 모음
 #### POSIX 
 posix 1003.1 standard.
 #### builtin
@@ -104,7 +104,7 @@ Words may not include unquoted metacharacters.
  
 
 
-## 구조도 그리기
+## 구조도
 ![](https://images.velog.io/images/ganadabang/post/edd69e7b-948c-4084-b80d-84f6e87a009a/Blank%20diagram%20(1).png)
 
 ![](https://images.velog.io/images/ganadabang/post/59b09e9a-a6bb-4b9b-96c1-62dd35ae3adc/Blank%20diagram%20-%20Page%201%20(1).png)
