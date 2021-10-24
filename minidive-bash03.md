@@ -257,6 +257,25 @@ To facilitate the implementation of the user interface to job control, the opera
 
 If the operating system on which Bash is running supports job control, Bash contains facilities to use it. Typing the suspend character (typically ‘^Z’, Control-Z) while a process is running causes that process to be stopped and returns control to Bash. Typing the delayed suspend character (typically ‘^Y’, Control-Y) causes the process to be stopped when it attempts to read input from the terminal, and control to be returned to Bash. The user then manipulates the state of this job, using the bg command to continue it in the background, the fg command to continue it in the foreground, or the kill command to kill it. A ‘^Z’ takes effect immediately, and has the additional side effect of causing pending output and typeahead to be discarded.
 
+### 8.2.5 Searching for Commands in the History
+
+<u>**Readline provides commands for searching through the command history**</u> (see Section 9.1 [Bash History Facilities], page 147) for lines containing a specified string. There are two search modes: incremental and non-incremental.history
+
+
+
+## 9.1 Bash History Facilities
+
+When the -o history option to the set builtin is enabled (see Section 4.3.1 [The Set Builtin], page 62), <u>**the shell provides access to the command history, the list of commands previously typed.**</u> The value of the HISTSIZE shell variable is used as the number of com- mands to save in a history list. The text of the last $HISTSIZE commands (default 500) is saved. The shell stores each command in the history list prior to parameter and vari- able expansion but after history expansion is performed, subject to the values of the shell variables HISTIGNORE and HISTCONTROL.
+
+**<u>When the shell starts up, the history is initialized from the file named by the HISTFILE variable (default ~/.bash_history)</u>**. The file named by the value of HISTFILE is truncated, if necessary, to contain no more than the number of lines specified by the value of the HISTFILESIZE variable. When a shell with history enabled exits, the last $HISTSIZE lines are copied from the history list to the file named by $HISTFILE. If the histappend shell option is set (see Section 4.2 [Bash Builtins], page 51), the lines are appended to the history file, otherwise the history file is overwritten. If HISTFILE is unset, or if the history file is unwritable, the history is not saved. After saving the history, the history file is truncated to contain no more than $HISTFILESIZE lines. If HISTFILESIZE is unset, or set to null, a non-numeric value, or a numeric value less than zero, the history file is not truncated.
+
+If the HISTTIMEFORMAT is set, the time stamp information associated with each history entry is written to the history file, marked with the history comment character. When the history file is read, lines beginning with the history comment character followed immediately by a digit are interpreted as timestamps for the following history entry.
+
+The builtin command fc may be used to list or edit and re-execute a portion of the history list. The history builtin may be used to display or modify the history list and manipulate the history file. When using command-line editing, search commands are available in each editing mode that provide access to the history list (see Section 8.4.2 [Commands For History], page 129).
+
+The shell allows control over which commands are saved on the history list. The HISTCONTROL and HISTIGNORE variables may be set to cause the shell to save only a subset of the commands entered. The cmdhist shell option, if enabled, causes the shell to attempt to save each line of a multi-line command in the same history entry, adding semicolons where necessary to preserve syntactic correctness. The lithist shell option causes the shell to save the command with embedded newlines instead of semicolons. The shopt builtin is used to set these options. See Section 4.3.2 [The Shopt Builtin], page 66, for a description of shopt.
+
+
 ## Underlines(밑줄 모음)
 
 - Redirection
@@ -317,6 +336,14 @@ If the operating system on which Bash is running supports job control, Bash cont
 
     - **<u>When Bash receives a SIGINT, it breaks out of any executing loops</u>. <u>In all cases, Bash ignores SIGQUIT</u>.**
     - <u>**The shell exits by default upon receipt of a SIGHUP**</u>
+
+- Readline
+
+    <u>**Readline provides commands for searching through the command history**</u> 
+
+- history
+
+    <u>**When the shell starts up, the history is initialized from the file named by the HISTFILE variable (default ~/.bash_history)**</u>
 
 ## 정리
 작업중 - 2021.10.24 
