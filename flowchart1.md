@@ -1,5 +1,5 @@
 # Flow Chart
-### Approximate minishell flow
+### A rough minishell flow
 
 ![](https://images.velog.io/images/ganadabang/post/066841b0-991d-43c6-904f-d22d5cf5698e/image.png)
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /><br>Created by [ganadabang](https://github.com/ganadabang).</br>
