@@ -1,5 +1,5 @@
 job을 실행시키기 위해서는 입력 문자열을 적절하게 가공해서 리스트를 생성해야 한다.
-## Roughly written init_list flowchart
+## Roughly written init_job flowchart
 
 ![](https://images.velog.io/images/ganadabang/post/06b7458c-8f9f-4b4a-b799-eb5b2029860f/image.png)
 [Bash Reference Manual, 3.1.1 Shell Operation, 2-4](https://www.gnu.org/software/bash/manual/html_node/Shell-Operation.html)
