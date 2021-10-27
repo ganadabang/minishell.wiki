@@ -22,7 +22,7 @@ t_job init_job(char *input, envp)
 
 
 #### 구현 아이디어
-1. (char \*)gettok(char \*str, char \*sep)를 구현하여 입력 문자열을 (char \*)blank_separators 단위로 잘라낸다.
+1. (char \*)strtok(char \*str, char \*sep)를 구현하여 입력 문자열을 (char \*)blank_separators 단위로 잘라낸다.
 2. token이 word operator 유형(매크로 또는 열거형)을 포함하는 목록을 만든다.
 
 ```c
