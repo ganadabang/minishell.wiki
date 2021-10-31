@@ -2,9 +2,10 @@
 
 ## echo $? | echo $?
 
+***무슨 일이 일어난 걸까?***    
+  
 <img src = "https://images.velog.io/images/ganadabang/post/4ff217a4-e541-4bd2-aa8d-1354dccc9d2a/image.png" width="750"/>
 
-***무슨 일이 일어난 걸까?***
 
 ### 갱신 방식 
 bash는 동기화(wait)할 때 
