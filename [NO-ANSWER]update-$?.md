@@ -55,6 +55,6 @@ bash 3.2 은 두번째 echo %? 를 실행하기 전 $? 값을 갱신하는데 �
 
 구현에 있어 결정적인 부분은 아니지만 많이 궁금했는데 일부 해소되어 기분이 좋았고, instruments 에 대해 알게돼 의미있었다.
 
-## Reference
+### Reference
 
 [1] The Open Group Base Specifications Issue 7, 2018 Edition, IEEE Std 1003.1-2017 , Oct. 24, 2021. [Online]. Available: https://pubs.opengroup.org/onlinepubs/9699919799/
