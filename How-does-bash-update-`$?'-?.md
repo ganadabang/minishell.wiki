@@ -26,7 +26,7 @@ signal 함수를 사용해 동기화하고 있구나하고 추측할 수 있었�
 
 <img src = "https://images.velog.io/images/ganadabang/post/dd7a90c4-f171-46fb-8dfb-d7ff94510a93/IMG_2ABF2A3154E5-1.jpeg" width="750"/>
 
-### 추측만 하지말고 Syscall Trace
+### Syscall Trace
 
 #### bash3.2
 ```
