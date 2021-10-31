@@ -90,7 +90,7 @@ typedef struct s_process
 }	t_process
 ```
 
-### 고민중 
+#### 고민중 
 file type을 macro를 쓸지, enum을 쓸지.
 job 구조체 설계.
 token리스트 노드를 file리스트 및 process리스트에서 어떻게 재사용할지.
