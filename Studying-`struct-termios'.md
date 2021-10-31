@@ -63,6 +63,7 @@ IEXTEN          0x00000400      /* enable DISCARD and LNEXT */
 ```
 
 ### Reference
+man
 - termios   
 https://www.gnu.org/software/libc/manual/html_node/Low_002dLevel-Terminal-Interface.html. 
 https://www.gnu.org/software/libc/manual/html_node/Special-Characters.html. 
